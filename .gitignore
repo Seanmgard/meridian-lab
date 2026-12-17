@@ -1,0 +1,13 @@
+/*
+!/.gitattributes
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/THREE-LICENSE.txt
+!/index.html
+!/meridian.svg
+!/reader-*.js
+!/cover-*.css
+!/files/
+/files/*
+!/files/*.bin
